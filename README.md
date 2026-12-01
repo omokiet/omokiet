@@ -3,7 +3,7 @@
   <p>Lập trình hệ thống, tự động hóa & hạ tầng từ TP.HCM</p>
 
   <a href="https://omokiet.github.io/Porfolio-page/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1200&color=4AF626&center=true&vCenter=true&width=640&lines=%3E+Ch%C3%A0o+b%E1%BA%A1n%2C+m%C3%ACnh+l%C3%A0+Ki%E1%BB%87t!;%3E+Th%C3%ADch+x%C3%A2y+backend+nhanh+v%C3%A0+h%E1%BB%87+th%E1%BB%91ng+%E1%BB%95n+%C4%91%E1%BB%8Bnh;%3E+%C4%90ang+t%C3%ACm+hi%E1%BB%83u+th%C3%AAm+DevOps%2C+Linux+v%C3%A0+Networking" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1200&color=4AF626&center=true&vCenter=true&width=640&lines=%3E+Hi%2C+I'm+Tuan+Kiet;%3E+Building+personal+utilities+%26+backend+tools;%3E+Exploring+Linux%2C+DevOps+%26+operations" alt="Typing SVG" />
   </a>
 
   <br />
