@@ -1,6 +1,7 @@
 <div align="center">
   <h1>Cao Võ Tuấn Kiệt</h1>
   <p>Lập trình hệ thống, tự động hóa & hạ tầng từ TP.HCM</p>
+  <p>Casual Gamer</p>
 
   <a href="https://omokiet.github.io/Porfolio-page/">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1200&color=4AF626&center=true&vCenter=true&width=640&lines=%3E+Hi%2C+I'm+Tuan+Kiet;%3E+Building+personal+utilities+%26+backend+tools;%3E+Exploring+Linux%2C+DevOps+%26+operations" alt="Typing SVG" />
@@ -51,12 +52,12 @@ Xin chào, mình là **Kiệt**, sinh viên năm 4 ngành CNTT tại **Trường
 
 ### Dự án nổi bật
 
-| Dự án | Mô tả | Công nghệ |
-| :--- | :--- | :--- |
-| **[Uptime Guardian](https://github.com/omokiet/UptimeGuardian)** | Nền tảng giám sát dịch vụ đa vùng tự lưu trữ với đồng thuận Quorum và cảnh báo Prometheus/Grafana | `Go` `FastAPI` `Redis` `PostgreSQL` `Docker` |
-| **[Password Manager](https://github.com/omokiet/password-manager)** | Ứng dụng quản lý mật khẩu ngoại tuyến Zero-Knowledge dùng Argon2id, SQLCipher và xóa RAM an toàn | `Rust` `Tauri v2` `React` `SQLCipher` |
-| **[Vul-Scanner](https://github.com/omokiet/Vul-scanner)** | Công cụ rà soát lỗ hổng web và cổng mạng tích hợp pipeline DevSecOps tự động | `Python` `Nmap` `Docker` `GitHub Actions` |
-| **[HCMUE Youth Portal](https://youth.hcmue.edu.vn)** | Cổng thông tin và quản lý nghiệp vụ Đoàn/Hội trường ĐH Sư phạm TP.HCM (99.8% uptime) | `FastAPI` `React` `PostgreSQL` `Nginx` |
+| Dự án                                                               | Mô tả                                                                                             | Công nghệ                                    |
+| :------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------ | :------------------------------------------- |
+| **[Uptime Guardian](https://github.com/omokiet/UptimeGuardian)**    | Nền tảng giám sát dịch vụ đa vùng tự lưu trữ với đồng thuận Quorum và cảnh báo Prometheus/Grafana | `Go` `FastAPI` `Redis` `PostgreSQL` `Docker` |
+| **[Password Manager](https://github.com/omokiet/password-manager)** | Ứng dụng quản lý mật khẩu ngoại tuyến Zero-Knowledge dùng Argon2id, SQLCipher và xóa RAM an toàn  | `Rust` `Tauri v2` `React` `SQLCipher`        |
+| **[Vul-Scanner](https://github.com/omokiet/Vul-scanner)**           | Công cụ rà soát lỗ hổng web và cổng mạng tích hợp pipeline DevSecOps tự động                      | `Python` `Nmap` `Docker` `GitHub Actions`    |
+| **[HCMUE Youth Portal](https://youth.hcmue.edu.vn)**                | Cổng thông tin và quản lý nghiệp vụ Đoàn/Hội trường ĐH Sư phạm TP.HCM (99.8% uptime)              | `FastAPI` `React` `PostgreSQL` `Nginx`       |
 
 <div align="center">
   <img width="180" src="./assets/Umamusume%20Pretty%20Derby%20GIF%20(2).gif" alt="Uma Musume Projects" />
