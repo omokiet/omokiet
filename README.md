@@ -31,7 +31,7 @@
 
 Xin chào, mình là **Kiệt**, sinh viên năm 4 ngành CNTT tại **Trường Đại học Sư phạm TP.HCM (HCMUE)**. Mình thích vọc vạch các thứ về linux, cũng như là thích code các sản phẩm phục vụ cho bản thân hằng ngày
 
-- **Đang tìm hiểu:** Các công cụ **DevOps** (Docker, Kubernetes, CI/CD, giám sát hệ thống), **Linux** và **Networking**.
+- **Đang tìm hiểu:** Docker, Kubernetes, CI/CD, Grafana Stack, Cloud Computing, **Linux** và **Networking**.
 - **Kết nối:** Mình luôn sẵn sàng trò chuyện về mọi thứ liên quan tới ứng dụng, hệ thống và tuyệt hơn nữa nếu như là về Game
 
 <br clear="right" />
