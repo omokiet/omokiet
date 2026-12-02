@@ -44,13 +44,13 @@ Xin chào, mình là **Kiệt**, sinh viên năm 4 ngành CNTT tại **Trường
 
 <br />
 
-<img src="https://skillicons.dev/icons?i=py,go,rust,ts,fastapi,react,postgres,redis,docker,kubernetes,linux,git&perline=6&theme=dark" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=py,ts,fastapi,react,postgres,redis,docker,kubernetes,linux,git&perline=6&theme=dark" alt="Tech Stack" />
 
 <br clear="right" />
 
 ---
 
-### Dự án nổi bật
+### Dự án cá nhân
 
 | Dự án                                                               | Mô tả                                                                                             | Công nghệ                                    |
 | :------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------ | :------------------------------------------- |
